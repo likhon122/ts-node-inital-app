@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import { TRouteModules } from './routes.types';
-import userRoutes from '../modules/users/user.route';
+import userRoutes from '../modules/users/user.routes';
 
 const router = Router();
 
